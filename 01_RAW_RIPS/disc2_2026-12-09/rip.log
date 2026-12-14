@@ -1,0 +1,92 @@
+Ripped 2026-12-09 1236 on stereo-au (Apple SuperDrive), cdparanoia 10.2 full paranoia, FLAC -8 verified
+
+CD location   : /dev/sr0
+CD driver name: GNU/Linux
+   access mode: IOCTL
+
+__________________________________
+
+Disc mode is listed as: CD-DA
+CD-ROM Track List (1 - 5)
+  #: MSF       LSN    Type   Green? Copy? Channels Premphasis?
+  1: 00:02:30  000030 audio  false  no    2        no
+  2: 09:48:16  043966 audio  false  no    2        no
+  3: 16:12:20  072770 audio  false  no    2        no
+  4: 29:28:68  132518 audio  false  no    2        no
+  5: 35:25:53  159278 audio  false  no    2        no
+170: 52:37:63  236688 leadout (530 MB raw, 530 MB formatted)
+Media Catalog Number (MCN): 
+Last CD Session LSN: 0
+audio status: no status
+ can't get volume levels
+__________________________________
+CD Analysis Report
+No CD-TEXT on Disc.
+cdparanoia III release 10.2 (September 11, 2008)
+
+Ripping from sector       0 (track  0 [0:00.00])
+	  to sector  236687 (track  5 [17:12.09])
+
+outputting to track00.cdda.wav
+
+
+
+outputting to track01.cdda.wav
+
+
+
+outputting to track02.cdda.wav
+
+
+
+outputting to track03.cdda.wav
+
+
+
+outputting to track04.cdda.wav
+
+
+
+outputting to track05.cdda.wav
+
+
+
+Done.
+
+
+
+== cdparanoia summary
+cdparanoia -B -d /dev/sr0 -L 
+cdparanoia III release 10.2 (September 11, 2008)
+
+Ripping from sector       0 (track  0 [0:00.00])
+	  to sector  236687 (track  5 [17:12.09])
+
+outputting to track00.cdda.wav
+
+
+
+outputting to track01.cdda.wav
+
+
+
+outputting to track02.cdda.wav
+
+
+
+outputting to track03.cdda.wav
+
+
+
+outputting to track04.cdda.wav
+
+
+
+outputting to track05.cdda.wav
+
+
+
+Done.
+
+
+6 tracks to FLAC

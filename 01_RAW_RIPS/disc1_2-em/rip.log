@@ -1,0 +1,149 @@
+Ripped 2026-12-10 1136 on stereo-au (Apple SuperDrive), cdparanoia 10.2 full paranoia, FLAC -8 verified
+
+CD location   : /dev/sr0
+CD driver name: GNU/Linux
+   access mode: IOCTL
+
+__________________________________
+
+Disc mode is listed as: CD-DA
+CD-ROM Track List (1 - 9)
+  #: MSF       LSN    Type   Green? Copy? Channels Premphasis?
+  1: 00:02:00  000000 audio  true   yes   2        no
+  2: 03:52:69  017319 audio  true   yes   2        no
+  3: 07:02:24  031524 audio  true   yes   2        no
+  4: 09:58:05  044705 audio  true   yes   2        no
+  5: 16:15:20  072995 audio  true   yes   2        no
+  6: 20:55:17  093992 audio  true   yes   2        no
+  7: 26:17:07  118132 audio  true   yes   2        no
+  8: 29:39:24  133299 audio  true   yes   2        no
+  9: 34:17:04  154129 audio  true   yes   2        no
+170: 41:54:13  188413 leadout (422 MB raw, 422 MB formatted)
+Media Catalog Number (MCN): 
+Last CD Session LSN: 0
+audio status: no status
+ can't get volume levels
+__________________________________
+CD Analysis Report
+
+Language 0 'English':
+CD-TEXT for Disc:
+	TITLE: 2 Em
+	PERFORMER: 1
+CD-TEXT for Track  1:
+	TITLE: 3 Em1
+	PERFORMER: 2
+CD-TEXT for Track  2:
+	PERFORMER: 2
+CD-TEXT for Track  3:
+	TITLE: 3 Em2
+	PERFORMER: 3
+CD-TEXT for Track  4:
+	TITLE: 4 Em
+CD-TEXT for Track  5:
+	TITLE: howl1
+	PERFORMER: howl1
+CD-TEXT for Track  6:
+	TITLE: 2nd take
+	PERFORMER: howl1
+CD-TEXT for Track  7:
+	TITLE: 3 Howl
+	PERFORMER: 2
+CD-TEXT for Track  8:
+	TITLE: howl3 actual 1st take
+	PERFORMER: howl3 actual 1st take
+CD-TEXT for Track  9:
+	TITLE: howl3 1st take
+	PERFORMER: howl3 1st take
+cdparanoia III release 10.2 (September 11, 2008)
+
+Ripping from sector       0 (track  1 [0:00.00])
+	  to sector  188412 (track  9 [7:37.08])
+
+outputting to track01.cdda.wav
+
+
+
+outputting to track02.cdda.wav
+
+
+
+outputting to track03.cdda.wav
+
+
+
+outputting to track04.cdda.wav
+
+
+
+outputting to track05.cdda.wav
+
+
+
+outputting to track06.cdda.wav
+
+
+
+outputting to track07.cdda.wav
+
+
+
+outputting to track08.cdda.wav
+
+
+
+outputting to track09.cdda.wav
+
+
+
+Done.
+
+
+
+== cdparanoia summary
+cdparanoia -B -d /dev/sr0 -L 
+cdparanoia III release 10.2 (September 11, 2008)
+
+Ripping from sector       0 (track  1 [0:00.00])
+	  to sector  188412 (track  9 [7:37.08])
+
+outputting to track01.cdda.wav
+
+
+
+outputting to track02.cdda.wav
+
+
+
+outputting to track03.cdda.wav
+
+
+
+outputting to track04.cdda.wav
+
+
+
+outputting to track05.cdda.wav
+
+
+
+outputting to track06.cdda.wav
+
+
+
+outputting to track07.cdda.wav
+
+
+
+outputting to track08.cdda.wav
+
+
+
+outputting to track09.cdda.wav
+
+
+
+Done.
+
+
+9 tracks to FLAC
