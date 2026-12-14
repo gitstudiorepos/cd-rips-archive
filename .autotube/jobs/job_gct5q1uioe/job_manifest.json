@@ -1,0 +1,514 @@
+{
+  "track": "track3_full_auto",
+  "recipe_type": "audio_track_cleanup",
+  "project_title": "cd-rips-archive \u2014 Audio Cleanup",
+  "audio_profile": "selective_track_cleanup",
+  "cleanup_tracks": [
+    {
+      "path": "01_RAW_RIPS/disc1_2-em/01 - 3 Em1.flac",
+      "slug": "01_01_3_Em1",
+      "title": "01 - 3 Em1",
+      "folder": "01_RAW_RIPS/disc1_2-em",
+      "size": 19605114,
+      "oid": "f24c191202031e328c5ea85175766477fe41cd36b2ce245a418e0739cc2e80a1",
+      "duration_sec": 0,
+      "enabled": true,
+      "preset": "auto"
+    },
+    {
+      "path": "01_RAW_RIPS/disc1_2-em/02.flac",
+      "slug": "02_02",
+      "title": "02",
+      "folder": "01_RAW_RIPS/disc1_2-em",
+      "size": 15033017,
+      "oid": "ff5a70896c3e9ee20024341faa2b781d86ce80bb1ccae7f924757bad9912246f",
+      "duration_sec": 0,
+      "enabled": true,
+      "preset": "auto"
+    },
+    {
+      "path": "01_RAW_RIPS/disc1_2-em/03 - 3 Em2.flac",
+      "slug": "03_03_3_Em2",
+      "title": "03 - 3 Em2",
+      "folder": "01_RAW_RIPS/disc1_2-em",
+      "size": 14227236,
+      "oid": "33599f7558c3ab9087ee2f102e8b69a2bdd7e71eb2888b89b8f7ae05befeb658",
+      "duration_sec": 0,
+      "enabled": true,
+      "preset": "auto"
+    },
+    {
+      "path": "01_RAW_RIPS/disc1_2-em/04 - 4 Em.flac",
+      "slug": "04_04_4_Em",
+      "title": "04 - 4 Em",
+      "folder": "01_RAW_RIPS/disc1_2-em",
+      "size": 26907154,
+      "oid": "45d6699ea6491a02c5ca9e55b55d0e0149187be8d857f712a26d823f09fb9979",
+      "duration_sec": 0,
+      "enabled": true,
+      "preset": "auto"
+    },
+    {
+      "path": "01_RAW_RIPS/disc1_2-em/05 - howl1.flac",
+      "slug": "05_05_howl1",
+      "title": "05 - howl1",
+      "folder": "01_RAW_RIPS/disc1_2-em",
+      "size": 20840758,
+      "oid": "41c28e7a0ffaa440c389cd1e662f83eec0bf00cb581c1ea3d8a2b8cc421e0281",
+      "duration_sec": 0,
+      "enabled": true,
+      "preset": "auto"
+    },
+    {
+      "path": "01_RAW_RIPS/disc1_2-em/06 - 2nd take.flac",
+      "slug": "06_06_2nd_take",
+      "title": "06 - 2nd take",
+      "folder": "01_RAW_RIPS/disc1_2-em",
+      "size": 25718325,
+      "oid": "6cdd34d155faa37cd0ce22d420c95ed0fb52e9af355c912e2fab66aae4322f52",
+      "duration_sec": 0,
+      "enabled": true,
+      "preset": "auto"
+    },
+    {
+      "path": "01_RAW_RIPS/disc1_2-em/07 - 3 Howl.flac",
+      "slug": "07_07_3_Howl",
+      "title": "07 - 3 Howl",
+      "folder": "01_RAW_RIPS/disc1_2-em",
+      "size": 16918470,
+      "oid": "7dbb743fd4fddd36a0c4f1d46ff6f46ec358a6d833282ee55f883ffdd4fc265c",
+      "duration_sec": 0,
+      "enabled": true,
+      "preset": "auto"
+    },
+    {
+      "path": "01_RAW_RIPS/disc1_2-em/08 - howl3 actual 1st take.flac",
+      "slug": "08_08_howl3_actual_1st_take",
+      "title": "08 - howl3 actual 1st take",
+      "folder": "01_RAW_RIPS/disc1_2-em",
+      "size": 22872664,
+      "oid": "53a199f1645dc5be96e343201cc05a906b1587edcf702e5dbfee06029845e872",
+      "duration_sec": 0,
+      "enabled": true,
+      "preset": "auto"
+    },
+    {
+      "path": "01_RAW_RIPS/disc1_2-em/09 - howl3 1st take.flac",
+      "slug": "09_09_howl3_1st_take",
+      "title": "09 - howl3 1st take",
+      "folder": "01_RAW_RIPS/disc1_2-em",
+      "size": 40701646,
+      "oid": "29dc33c2d273cf444bdf60aed0d941cdf1265003cde0d35b820c35f690aab850",
+      "duration_sec": 0,
+      "enabled": true,
+      "preset": "auto"
+    },
+    {
+      "path": "01_RAW_RIPS/disc2_2026-12-09/01.flac",
+      "slug": "10_01",
+      "title": "01",
+      "folder": "01_RAW_RIPS/disc2_2026-12-09",
+      "size": 56894428,
+      "oid": "98526bc54cdaa66449a05fd1ac2e502e402269d33e888878f807e53820094014",
+      "duration_sec": 0,
+      "enabled": false,
+      "preset": "auto"
+    },
+    {
+      "path": "01_RAW_RIPS/disc2_2026-12-09/02.flac",
+      "slug": "11_02",
+      "title": "02",
+      "folder": "01_RAW_RIPS/disc2_2026-12-09",
+      "size": 37895520,
+      "oid": "9a95c05a12ef7c4f7a42f722a28d30772c49ebddd2ae818ba9a24f2dc75488ba",
+      "duration_sec": 0,
+      "enabled": false,
+      "preset": "auto"
+    },
+    {
+      "path": "01_RAW_RIPS/disc2_2026-12-09/03.flac",
+      "slug": "12_03",
+      "title": "03",
+      "folder": "01_RAW_RIPS/disc2_2026-12-09",
+      "size": 66181197,
+      "oid": "531c96214b2f298035b38e5d0f08ce6610128c249637a49151e5775470d1a187",
+      "duration_sec": 0,
+      "enabled": false,
+      "preset": "auto"
+    },
+    {
+      "path": "01_RAW_RIPS/disc2_2026-12-09/04.flac",
+      "slug": "13_04",
+      "title": "04",
+      "folder": "01_RAW_RIPS/disc2_2026-12-09",
+      "size": 31774181,
+      "oid": "2480920c5902cbd659e937a69d67bb6fecccdf99ae4345c9a3b7c1003c50bf02",
+      "duration_sec": 0,
+      "enabled": false,
+      "preset": "auto"
+    },
+    {
+      "path": "01_RAW_RIPS/disc2_2026-12-09/05.flac",
+      "slug": "14_05",
+      "title": "05",
+      "folder": "01_RAW_RIPS/disc2_2026-12-09",
+      "size": 91177520,
+      "oid": "b46b9b9f032d621a039c9099c194caabda89561340e18abcd107a8735618e0f6",
+      "duration_sec": 0,
+      "enabled": false,
+      "preset": "auto"
+    }
+  ],
+  "autonomous": false,
+  "deliverables": {
+    "flac_master": true,
+    "wav_master": false,
+    "mp3_master": true,
+    "mp3_bitrate": "192k",
+    "normalize_lufs": false,
+    "target_lufs": -14,
+    "trim_trailing_silence": false,
+    "processing_report": true
+  },
+  "outputs": {
+    "namespace": "job_gct5q1uioe_cleanup",
+    "subdir": "02_AUDIO_MIX_BOUNCES/autoMagicTube_Cleanup"
+  },
+  "notes": "Selective Audio Track Cleanup (9 track(s) selected)",
+  "source_map": {
+    "continuous_cameras": [],
+    "equirectangular_360": [],
+    "broll_bins": [],
+    "multitrack_audio": [
+      {
+        "folder": "01_RAW_RIPS/disc2_2026-12-09",
+        "fileCount": 5,
+        "totalBytes": 283922846,
+        "channelNames": [],
+        "takeCount": 0,
+        "passes": [],
+        "logicProjects": []
+      },
+      {
+        "folder": "01_RAW_RIPS/disc1_2-em",
+        "fileCount": 9,
+        "totalBytes": 202824384,
+        "channelNames": [],
+        "takeCount": 0,
+        "passes": [],
+        "logicProjects": []
+      }
+    ],
+    "audio_bounces": [],
+    "audio_tracks": [
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/01 - 3 Em1.flac",
+        "folder": "01_RAW_RIPS/disc1_2-em",
+        "name": "01 - 3 Em1.flac",
+        "ext": ".flac",
+        "size": 19605114,
+        "oid": "f24c191202031e328c5ea85175766477fe41cd36b2ce245a418e0739cc2e80a1",
+        "isLfs": true,
+        "gcsExists": true,
+        "durationSec": 0
+      },
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/02.flac",
+        "folder": "01_RAW_RIPS/disc1_2-em",
+        "name": "02.flac",
+        "ext": ".flac",
+        "size": 15033017,
+        "oid": "ff5a70896c3e9ee20024341faa2b781d86ce80bb1ccae7f924757bad9912246f",
+        "isLfs": true,
+        "gcsExists": true,
+        "durationSec": 0
+      },
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/03 - 3 Em2.flac",
+        "folder": "01_RAW_RIPS/disc1_2-em",
+        "name": "03 - 3 Em2.flac",
+        "ext": ".flac",
+        "size": 14227236,
+        "oid": "33599f7558c3ab9087ee2f102e8b69a2bdd7e71eb2888b89b8f7ae05befeb658",
+        "isLfs": true,
+        "gcsExists": true,
+        "durationSec": 0
+      },
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/04 - 4 Em.flac",
+        "folder": "01_RAW_RIPS/disc1_2-em",
+        "name": "04 - 4 Em.flac",
+        "ext": ".flac",
+        "size": 26907154,
+        "oid": "45d6699ea6491a02c5ca9e55b55d0e0149187be8d857f712a26d823f09fb9979",
+        "isLfs": true,
+        "gcsExists": true,
+        "durationSec": 0
+      },
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/05 - howl1.flac",
+        "folder": "01_RAW_RIPS/disc1_2-em",
+        "name": "05 - howl1.flac",
+        "ext": ".flac",
+        "size": 20840758,
+        "oid": "41c28e7a0ffaa440c389cd1e662f83eec0bf00cb581c1ea3d8a2b8cc421e0281",
+        "isLfs": true,
+        "gcsExists": true,
+        "durationSec": 0
+      },
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/06 - 2nd take.flac",
+        "folder": "01_RAW_RIPS/disc1_2-em",
+        "name": "06 - 2nd take.flac",
+        "ext": ".flac",
+        "size": 25718325,
+        "oid": "6cdd34d155faa37cd0ce22d420c95ed0fb52e9af355c912e2fab66aae4322f52",
+        "isLfs": true,
+        "gcsExists": true,
+        "durationSec": 0
+      },
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/07 - 3 Howl.flac",
+        "folder": "01_RAW_RIPS/disc1_2-em",
+        "name": "07 - 3 Howl.flac",
+        "ext": ".flac",
+        "size": 16918470,
+        "oid": "7dbb743fd4fddd36a0c4f1d46ff6f46ec358a6d833282ee55f883ffdd4fc265c",
+        "isLfs": true,
+        "gcsExists": true,
+        "durationSec": 0
+      },
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/08 - howl3 actual 1st take.flac",
+        "folder": "01_RAW_RIPS/disc1_2-em",
+        "name": "08 - howl3 actual 1st take.flac",
+        "ext": ".flac",
+        "size": 22872664,
+        "oid": "53a199f1645dc5be96e343201cc05a906b1587edcf702e5dbfee06029845e872",
+        "isLfs": true,
+        "gcsExists": true,
+        "durationSec": 0
+      },
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/09 - howl3 1st take.flac",
+        "folder": "01_RAW_RIPS/disc1_2-em",
+        "name": "09 - howl3 1st take.flac",
+        "ext": ".flac",
+        "size": 40701646,
+        "oid": "29dc33c2d273cf444bdf60aed0d941cdf1265003cde0d35b820c35f690aab850",
+        "isLfs": true,
+        "gcsExists": true,
+        "durationSec": 0
+      },
+      {
+        "path": "01_RAW_RIPS/disc2_2026-12-09/01.flac",
+        "folder": "01_RAW_RIPS/disc2_2026-12-09",
+        "name": "01.flac",
+        "ext": ".flac",
+        "size": 56894428,
+        "oid": "98526bc54cdaa66449a05fd1ac2e502e402269d33e888878f807e53820094014",
+        "isLfs": true,
+        "gcsExists": true,
+        "durationSec": 0
+      },
+      {
+        "path": "01_RAW_RIPS/disc2_2026-12-09/02.flac",
+        "folder": "01_RAW_RIPS/disc2_2026-12-09",
+        "name": "02.flac",
+        "ext": ".flac",
+        "size": 37895520,
+        "oid": "9a95c05a12ef7c4f7a42f722a28d30772c49ebddd2ae818ba9a24f2dc75488ba",
+        "isLfs": true,
+        "gcsExists": true,
+        "durationSec": 0
+      },
+      {
+        "path": "01_RAW_RIPS/disc2_2026-12-09/03.flac",
+        "folder": "01_RAW_RIPS/disc2_2026-12-09",
+        "name": "03.flac",
+        "ext": ".flac",
+        "size": 66181197,
+        "oid": "531c96214b2f298035b38e5d0f08ce6610128c249637a49151e5775470d1a187",
+        "isLfs": true,
+        "gcsExists": true,
+        "durationSec": 0
+      },
+      {
+        "path": "01_RAW_RIPS/disc2_2026-12-09/04.flac",
+        "folder": "01_RAW_RIPS/disc2_2026-12-09",
+        "name": "04.flac",
+        "ext": ".flac",
+        "size": 31774181,
+        "oid": "2480920c5902cbd659e937a69d67bb6fecccdf99ae4345c9a3b7c1003c50bf02",
+        "isLfs": true,
+        "gcsExists": true,
+        "durationSec": 0
+      },
+      {
+        "path": "01_RAW_RIPS/disc2_2026-12-09/05.flac",
+        "folder": "01_RAW_RIPS/disc2_2026-12-09",
+        "name": "05.flac",
+        "ext": ".flac",
+        "size": 91177520,
+        "oid": "b46b9b9f032d621a039c9099c194caabda89561340e18abcd107a8735618e0f6",
+        "isLfs": true,
+        "gcsExists": true,
+        "durationSec": 0
+      }
+    ],
+    "excluded_paths": []
+  },
+  "job_id": "gct5q1uioeYivkolmwSX",
+  "job_slug": "job_gct5q1uioe",
+  "repo_full_name": "gitstudiorepos/cd-rips-archive",
+  "source_branch": "main",
+  "inputs": {
+    "lfs_files": [
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/01 - 3 Em1.flac",
+        "kind": "audio",
+        "oid": "f24c191202031e328c5ea85175766477fe41cd36b2ce245a418e0739cc2e80a1",
+        "size": 19605114,
+        "leafFolder": "01_RAW_RIPS/disc1_2-em",
+        "excludedReason": null,
+        "isAvchd": false,
+        "probe": null
+      },
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/02.flac",
+        "kind": "audio",
+        "oid": "ff5a70896c3e9ee20024341faa2b781d86ce80bb1ccae7f924757bad9912246f",
+        "size": 15033017,
+        "leafFolder": "01_RAW_RIPS/disc1_2-em",
+        "excludedReason": null,
+        "isAvchd": false,
+        "probe": null
+      },
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/03 - 3 Em2.flac",
+        "kind": "audio",
+        "oid": "33599f7558c3ab9087ee2f102e8b69a2bdd7e71eb2888b89b8f7ae05befeb658",
+        "size": 14227236,
+        "leafFolder": "01_RAW_RIPS/disc1_2-em",
+        "excludedReason": null,
+        "isAvchd": false,
+        "probe": null
+      },
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/04 - 4 Em.flac",
+        "kind": "audio",
+        "oid": "45d6699ea6491a02c5ca9e55b55d0e0149187be8d857f712a26d823f09fb9979",
+        "size": 26907154,
+        "leafFolder": "01_RAW_RIPS/disc1_2-em",
+        "excludedReason": null,
+        "isAvchd": false,
+        "probe": null
+      },
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/05 - howl1.flac",
+        "kind": "audio",
+        "oid": "41c28e7a0ffaa440c389cd1e662f83eec0bf00cb581c1ea3d8a2b8cc421e0281",
+        "size": 20840758,
+        "leafFolder": "01_RAW_RIPS/disc1_2-em",
+        "excludedReason": null,
+        "isAvchd": false,
+        "probe": null
+      },
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/06 - 2nd take.flac",
+        "kind": "audio",
+        "oid": "6cdd34d155faa37cd0ce22d420c95ed0fb52e9af355c912e2fab66aae4322f52",
+        "size": 25718325,
+        "leafFolder": "01_RAW_RIPS/disc1_2-em",
+        "excludedReason": null,
+        "isAvchd": false,
+        "probe": null
+      },
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/07 - 3 Howl.flac",
+        "kind": "audio",
+        "oid": "7dbb743fd4fddd36a0c4f1d46ff6f46ec358a6d833282ee55f883ffdd4fc265c",
+        "size": 16918470,
+        "leafFolder": "01_RAW_RIPS/disc1_2-em",
+        "excludedReason": null,
+        "isAvchd": false,
+        "probe": null
+      },
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/08 - howl3 actual 1st take.flac",
+        "kind": "audio",
+        "oid": "53a199f1645dc5be96e343201cc05a906b1587edcf702e5dbfee06029845e872",
+        "size": 22872664,
+        "leafFolder": "01_RAW_RIPS/disc1_2-em",
+        "excludedReason": null,
+        "isAvchd": false,
+        "probe": null
+      },
+      {
+        "path": "01_RAW_RIPS/disc1_2-em/09 - howl3 1st take.flac",
+        "kind": "audio",
+        "oid": "29dc33c2d273cf444bdf60aed0d941cdf1265003cde0d35b820c35f690aab850",
+        "size": 40701646,
+        "leafFolder": "01_RAW_RIPS/disc1_2-em",
+        "excludedReason": null,
+        "isAvchd": false,
+        "probe": null
+      },
+      {
+        "path": "01_RAW_RIPS/disc2_2026-12-09/01.flac",
+        "kind": "audio",
+        "oid": "98526bc54cdaa66449a05fd1ac2e502e402269d33e888878f807e53820094014",
+        "size": 56894428,
+        "leafFolder": "01_RAW_RIPS/disc2_2026-12-09",
+        "excludedReason": null,
+        "isAvchd": false,
+        "probe": null
+      },
+      {
+        "path": "01_RAW_RIPS/disc2_2026-12-09/02.flac",
+        "kind": "audio",
+        "oid": "9a95c05a12ef7c4f7a42f722a28d30772c49ebddd2ae818ba9a24f2dc75488ba",
+        "size": 37895520,
+        "leafFolder": "01_RAW_RIPS/disc2_2026-12-09",
+        "excludedReason": null,
+        "isAvchd": false,
+        "probe": null
+      },
+      {
+        "path": "01_RAW_RIPS/disc2_2026-12-09/03.flac",
+        "kind": "audio",
+        "oid": "531c96214b2f298035b38e5d0f08ce6610128c249637a49151e5775470d1a187",
+        "size": 66181197,
+        "leafFolder": "01_RAW_RIPS/disc2_2026-12-09",
+        "excludedReason": null,
+        "isAvchd": false,
+        "probe": null
+      },
+      {
+        "path": "01_RAW_RIPS/disc2_2026-12-09/04.flac",
+        "kind": "audio",
+        "oid": "2480920c5902cbd659e937a69d67bb6fecccdf99ae4345c9a3b7c1003c50bf02",
+        "size": 31774181,
+        "leafFolder": "01_RAW_RIPS/disc2_2026-12-09",
+        "excludedReason": null,
+        "isAvchd": false,
+        "probe": null
+      },
+      {
+        "path": "01_RAW_RIPS/disc2_2026-12-09/05.flac",
+        "kind": "audio",
+        "oid": "b46b9b9f032d621a039c9099c194caabda89561340e18abcd107a8735618e0f6",
+        "size": 91177520,
+        "leafFolder": "01_RAW_RIPS/disc2_2026-12-09",
+        "excludedReason": null,
+        "isAvchd": false,
+        "probe": null
+      }
+    ]
+  },
+  "region_config": {
+    "workerRegion": "australia-southeast1"
+  },
+  "nle_targets": [],
+  "vfx_profile": {}
+}
